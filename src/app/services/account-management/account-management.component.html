@@ -1,0 +1,70 @@
+<section class="advertising-campaigns-wrapper">
+  <div class="campaign-header">
+    <div class="header-background">
+      <img src="assets/images/webimgs/img6.jpg" alt="Account Management Service" />
+    </div>
+    <div class="header-overlay">
+      <h1 class="title">{{ "Service1.PageImgTitle" | translate }}</h1>
+      <p class="subtitle">
+        {{ "Service1.PageImgDesc" | translate }}
+      </p>
+    </div>
+  </div>
+
+  <div class="campaign-content container">
+    <h2>{{ "Service1.Sec2Title" | translate }}</h2>
+    <p>
+      {{ "Service1.Sec2Desc" | translate }}
+    </p>
+
+    <div class="campaign-features">
+      <div class="feature-item">
+        <i class="fa fa-tasks"></i>
+        <h3>{{ "Service1.Sec2Card1Title" | translate }}</h3>
+        <p>{{ "Service1.Sec2Card1Desc" | translate }}</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa fa-chart-line"></i>
+        <h3>{{ "Service1.Sec2Card2Title" | translate }}</h3>
+        <p>{{ "Service1.Sec2Card2Desc" | translate }}</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa fa-users"></i>
+        <h3>{{ "Service1.Sec2Card3Title" | translate }}</h3>
+        <p>{{ "Service1.Sec2Card3Desc" | translate }}</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa fa-file-alt"></i>
+        <h3>{{ "Service1.Sec2Card4Title" | translate }}</h3>
+        <p>{{ "Service1.Sec2Card4Desc" | translate }}</p>
+      </div>
+    </div>
+
+    <div class="media-showcase">
+      <h3>{{ "Service1.Sec3Title" | translate }}</h3>
+      <div class="media-grid">
+        <img src="assets/images/webimgs/img1.jpg" alt="Account Management Example" (click)="openImage('assets/images/webimgs/img1.jpg')" />
+        <img src="assets/images/webimgs/img2.jpg" alt="Account Management Example" (click)="openImage('assets/images/webimgs/img2.jpg')" />
+        <img src="assets/images/webimgs/img3.jpg" alt="Account Management Example" (click)="openImage('assets/images/webimgs/img3.jpg')" />
+        <img src="assets/images/webimgs/img4.jpg" alt="Account Management Example" (click)="openImage('assets/images/webimgs/img4.jpg')" />
+      </div>
+      <!-- Modal Viewer -->
+      <div class="image-modal" *ngIf="selectedImage" (click)="closeImage()">
+        <div class="modal-image-wrapper" (click)="$event.stopPropagation()">
+          <img [src]="selectedImage" alt="Full View" />
+          <button class="close-btn" (click)="closeImage()">×</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-section">
+      <a
+        href="https://wa.me/96877463736?text=Hi, I would like to inquire about your Account Management Service1."
+        class="cta-button"
+        target="_blank"
+      >
+        {{ "Service1.Sec4Button" | translate }}
+      </a>
+    </div>
+  </div>
+</section>

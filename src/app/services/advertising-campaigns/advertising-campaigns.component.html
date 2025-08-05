@@ -1,0 +1,70 @@
+<section class="advertising-campaigns-wrapper">
+  <div class="campaign-header">
+    <div class="header-background">
+      <img src="assets/images/webimgs/img6.jpg" alt="Advertising Campaigns Service" />
+    </div>
+    <div class="header-overlay">
+      <h1 class="title">{{ "Service5.PageImgTitle" | translate }}</h1>
+      <p class="subtitle">
+        {{ "Service5.PageImgDesc" | translate }}
+      </p>
+    </div>
+  </div>
+
+  <div class="campaign-content container">
+    <h2>{{ "Service5.Sec2Title" | translate }}</h2>
+    <p>
+      {{ "Service5.Sec2Title" | translate }}
+    </p>
+
+    <div class="campaign-features">
+      <div class="feature-item">
+        <i class="fa fa-bullseye"></i>
+        <h3>{{ "Service5.Sec2Card1Title" | translate }}</h3>
+        <p>{{ "Service5.Sec2Card1Desc" | translate }}</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa fa-chart-bar"></i>
+        <h3>{{ "Service5.Sec2Card2Title" | translate }}</h3>
+        <p>{{ "Service5.Sec2Card2Desc" | translate }}</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa fa-sync-alt"></i>
+        <h3>{{ "Service5.Sec2Card3Title" | translate }}</h3>
+        <p>{{ "Service5.Sec2Card3Desc" | translate }}</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa fa-file-alt"></i>
+        <h3>{{ "Service5.Sec2Card4Title" | translate }}</h3>
+        <p>{{ "Service5.Sec2Card4Desc" | translate }}</p>
+      </div>
+    </div>
+
+    <div class="media-showcase">
+      <h3>{{ "Service5.Sec3Title" | translate }}</h3>
+      <div class="media-grid">
+        <img src="assets/images/webimgs/img5.jpg" alt="Advertising Campaign Example" (click)="openImage('assets/images/webimgs/img5.jpg')" />
+        <img src="assets/images/webimgs/img6.jpg" alt="Advertising Campaign Example" (click)="openImage('assets/images/webimgs/img6.jpg')" />
+        <img src="assets/images/webimgs/img7.webp" alt="Advertising Campaign Example" (click)="openImage('assets/images/webimgs/img7.webp')" />
+        <img src="assets/images/webimgs/img8.webp" alt="Advertising Campaign Example" (click)="openImage('assets/images/webimgs/img8.webp')" />
+      </div>
+      <!-- Modal Viewer -->
+      <div class="image-modal" *ngIf="selectedImage" (click)="closeImage()">
+        <div class="modal-image-wrapper" (click)="$event.stopPropagation()">
+          <img [src]="selectedImage" alt="Full View" />
+          <button class="close-btn" (click)="closeImage()">×</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-section">
+      <a
+        href="https://wa.me/96877463736?text=Hi, I would like to inquire about your Advertising Campaigns Service5."
+        class="cta-button"
+        target="_blank"
+      >
+        {{ "Service5.Sec4Button" | translate }}
+      </a>
+    </div>
+  </div>
+</section>

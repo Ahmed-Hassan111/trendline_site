@@ -1,0 +1,70 @@
+<section class="advertising-campaigns-wrapper">
+  <div class="campaign-header">
+    <div class="header-background">
+      <img src="assets/images/webimgs/img6.jpg" alt="Strategy & Analysis Service" />
+    </div>
+    <div class="header-overlay">
+      <h1 class="title">{{ "Service4.PageImgTitle" | translate }}</h1>
+      <p class="subtitle">
+        {{ "Service4.PageImgDesc" | translate }}
+      </p>
+    </div>
+  </div>
+
+  <div class="campaign-content container">
+    <h2>{{ "Service4.Sec2Title" | translate }}</h2>
+    <p>
+      {{ "Service4.Sec2Desc" | translate }}
+    </p>
+
+    <div class="campaign-features">
+      <div class="feature-item">
+        <i class="fa fa-search"></i>
+        <h3>{{ "Service4.Sec2Card1Title" | translate }}</h3>
+        <p>{{ "Service4.Sec2Card1Desc" | translate }}</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa fa-bullseye"></i>
+        <h3>{{ "Service4.Sec2Card2Title" | translate }}</h3>
+        <p>{{ "Service4.Sec2Card2Desc" | translate }}</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa fa-chart-line"></i>
+        <h3>{{ "Service4.Sec2Card3Title" | translate }}</h3>
+        <p>{{ "Service4.Sec2Card3Desc" | translate }}</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa fa-file-alt"></i>
+        <h3>{{ "Service4.Sec2Card4Title" | translate }}</h3>
+        <p>{{ "Service4.Sec2Card4Desc" | translate }}</p>
+      </div>
+    </div>
+
+    <div class="media-showcase">
+      <h3>{{ "Service4.Sec3Title" | translate }}</h3>
+      <div class="media-grid">
+        <img src="assets/images/webimgs/img7.webp" alt="Strategy & Analysis Example" (click)="openImage('assets/images/webimgs/img7.webp')" />
+        <img src="assets/images/webimgs/img8.webp" alt="Strategy & Analysis Example" (click)="openImage('assets/images/webimgs/img8.webp')" />
+        <img src="assets/images/webimgs/img9.webp" alt="Strategy & Analysis Example" (click)="openImage('assets/images/webimgs/img9.webp')" />
+        <img src="assets/images/webimgs/img10.jpg" alt="Strategy & Analysis Example" (click)="openImage('assets/images/webimgs/img10.jpg')" />
+      </div>
+      <!-- Modal Viewer -->
+      <div class="image-modal" *ngIf="selectedImage" (click)="closeImage()">
+        <div class="modal-image-wrapper" (click)="$event.stopPropagation()">
+          <img [src]="selectedImage" alt="Full View" />
+          <button class="close-btn" (click)="closeImage()">×</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-section">
+      <a
+        href="https://wa.me/96877463736?text=Hi, I would like to inquire about your Strategy & Analysis Service4."
+        class="cta-button"
+        target="_blank"
+      >
+        {{ "Service4.Sec4Button" | translate }}
+      </a>
+    </div>
+  </div>
+</section>

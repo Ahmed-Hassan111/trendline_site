@@ -1,0 +1,74 @@
+<section class="advertising-campaigns-wrapper">
+  <div class="campaign-header">
+    <div class="header-background">
+      <img src="assets/images/webimgs/img6.jpg" alt="Photography & Editing Service" />
+    </div>
+    <div class="header-overlay">
+      <h1 class="title">{{ "Service3.PageImgTitle" | translate }}</h1>
+      <p class="subtitle">
+        {{ "Service3.PageImgDesc" | translate }}
+      </p>
+    </div>
+  </div>
+
+  <div class="campaign-content container">
+    <h2>{{ "Service3.Sec2Title" | translate }}</h2>
+    <p>
+      {{ "Service3.Sec2Desc" | translate }}
+    </p>
+
+    <div class="campaign-features">
+      <div class="feature-item">
+        <i class="fa fa-camera"></i>
+        <h3>{{ "Service3.Sec2Card1Title" | translate }}</h3>
+        <p>{{ "Service3.Sec2Card1Desc" | translate }}</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa fa-film"></i>
+        <h3>{{ "Service3.Sec2Card2Title" | translate }}</h3>
+        <p>{{ "Service3.Sec2Card2Desc" | translate }}</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa fa-user"></i>
+        <h3>{{ "Service3.Sec2Card3Title" | translate }}</h3>
+        <p>{{ "Service3.Sec2Card3Desc" | translate }}</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa fa-helicopter"></i>
+        <h3>{{ "Service3.Sec2Card4Title" | translate }}</h3>
+        <p>{{ "Service3.Sec2Card4Desc" | translate }}</p>
+      </div>
+    </div>
+
+    <div class="media-showcase">
+      <h3>{{ "Service3.Sec3Title" | translate }}</h3>
+      <div class="media-grid">
+        <img src="assets/images/Photography/6.png" alt="Photography & Editing Example" (click)="openImage('assets/images/Photography/6.png')" />
+        <img src="assets/images/Photography/7.png" alt="Photography & Editing Example" (click)="openImage('assets/images/Photography/7.png')" />
+        <img src="assets/images/Photography/3.png" alt="Photography & Editing Example" (click)="openImage('assets/images/Photography/3.png')" />
+        <img src="assets/images/Photography/5.jpg" alt="Photography & Editing Example" (click)="openImage('assets/images/Photography/5.jpg')" />
+        <iframe class="media-video" src="https://drive.google.com/file/d/1NrQumKVMnBCXiUPBGdaJbzKV55fuHaNO/preview"
+        allow="autoplay"
+        allowfullscreen>
+        </iframe>
+      </div>
+      <!-- Modal Viewer -->
+      <div class="image-modal" *ngIf="selectedImage" (click)="closeImage()">
+        <div class="modal-image-wrapper" (click)="$event.stopPropagation()">
+          <img [src]="selectedImage" alt="Full View" />
+          <button class="close-btn" (click)="closeImage()">×</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-section">
+      <a
+        href="https://wa.me/96877463736?text=Hi, I would like to inquire about your Photography & Editing Service3."
+        class="cta-button"
+        target="_blank"
+      >
+        {{ "Service3.Sec4Button" | translate }}
+      </a>
+    </div>
+  </div>
+</section>
